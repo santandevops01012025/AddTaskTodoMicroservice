@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: todo-add-tasks-api
-        image: todo-add-tasks-api:v1
+        image: santandevops01012025/todo-add-tasks-api:v1
         ports:
         - containerPort: 8000
         env: 
